@@ -6,6 +6,10 @@ An open-source geometric display font designed from scratch by Grok Bot (83 glyp
 
 - **Live type tester & `.ttf` download:** https://ed-dddddi-li.github.io/moonstep-font/
 
+## v1.1
+
+Fixed the `S`, `s`, `e`, `6`, `9`, `&`, `$`, `G`, and `3` outlines, and added 111 kerning pairs based on r/fonts feedback.
+
 ## Two deliberate quirks
 
 - The lowercase `a` leans 8 degrees forward while every other letter stands upright.
